@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.4">
+    <title>elevio.agency - Full-Service Digital Agency</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- White Fumes Canvas Overlay -->
+    <canvas id="fumes-canvas" class="fumes-canvas"></canvas>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo-left">
+                <a href="#home" class="logo-link">
+                    <img src="ELEVIO.png" alt="Elevio Logo" class="logo-image">
+                </a>
+            </div>
+            <div class="header-agency" aria-hidden="true"></div>
+            <nav class="nav">
+                <div class="nav-links">
+                    <a href="#home">HOME</a>
+                    <a href="#about">ABOUT US</a>
+                    <a href="#services">SERVICES</a>
+                    <a href="#get-quote">GET QUOTE</a>
+                </div>
+                <button class="contact-btn" onclick="scrollToContact()">Contact Us</button>
+            </nav>
+            <div class="logo-right">
+                <a href="#home" class="logo-link">
+                    <img src="ELEVIO lolgo.png" alt="Elevio Logo" class="logo-image">
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1 class="hero-title">FULL-SERVICE <span class="hero-agency">DIGITAL MARKETING AGENCY</span></h1>
+                <p class="hero-subtitle">Elevating your company to the next level</p>
+            </div>
+        </section>
+
+    <section class="about" id="about">
+        <div class="about-content">
+        <h2>About Us</h2>
+    <p>
+        At Elevio, we’re not just another digital marketing agency. We’re a team of five specialists bringing mastery in every critical area of brand growth: strategy, creativity, technology, and execution.
+
+        Cinematography & Photography → We craft visuals that don’t just look good, they sell. From cinematic ads to high-conversion product shoots, we know how to make people stop scrolling.
+        
+        Design → Posters, campaigns, and graphics that build brand identity and speak your customer’s language.
+        
+        Marketing & Social Media Management → We don’t just post content, we engineer strategies that drive engagement, sales, and long-term community growth.
+        
+        Web Design & Tech → A website isn’t a brochure, it’s your 24/7 salesman. We design, manage, and optimize so it converts.
+        
+        SEO, PR & Strategy → Visibility is leverage. We put your brand where it needs to be seen, heard, and remembered.
+        
+        Our niches are restobars, cafes, product-based companies, and influencers—industries where storytelling meets consumer action. We understand these markets, and we know what makes them tick.
+        
+        At Elevio, we don’t chase one-off gigs. We build long-term partnerships with brands ready to scale. Every project we take on is handled like it’s our own, and every rupee you spend is treated as an investment we’re accountable for.
+        
+        This isn’t about likes and followers. It’s about attention, trust, and results.
+        That’s what we deliver.
+    </p>
+    <p>
+      With a focus on collaboration and cutting-edge technology, we deliver tailored 
+      solutions that elevate your brand and connect you with your audience effectively.
+    </p>
+    </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+        <div class="services-content">
+            <h2 class="section-title">Services</h2>
+            <p class="section-subtitle">Everything you need to grow your brand</p>
+            <div class="service-grid" id="servicesTrack">
+                <a href="photography-videography.html" class="service-card" data-bg="20251006_1048_Creative Visual Services_simple_compose_01k6vz8f10eyrsfyj88qpvd8xq.png">
+                    <div class="content">
+                        <h3>Photography & Videography</h3>
+                        <p>Product, lifestyle, and brand shoots optimized for ads and conversion.</p>
+                    </div>
+                </a>
+                <a href="social-media-marketing.html" class="service-card" data-bg="social media marketing template.png">
+                    <div class="content">
+                        <h3>Social Media Marketing</h3>
+                        <p>End‑to‑end social media strategy, content calendars, and community growth.</p>
+                    </div>
+                </a>
+                <a href="website-design-seo.html" class="service-card" data-bg="website & smma.png">
+                    <div class="content">
+                        <h3>Website Design & SEO</h3>
+                        <p>Fast, responsive websites with clean UX and CMS for easy updates.</p>
+                    </div>
+                </a>
+                <a href="ad-creation-graphic-design.html" class="service-card" data-bg="ad creation and. graphic designing.png">
+                    <div class="content">
+                        <h3>Ad Creation & Graphic Designing</h3>
+                        <p>Creative concepts, scripting, and production tailored for paid performance.</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+        <!-- Get Quote CTA -->
+        <section class="get-quote" id="get-quote">
+            <div class="get-quote-content">
+                <h2 class="gq-title">Ready to grow faster?</h2>
+                <p class="gq-subtitle">Tell us about your brand and we’ll come back with a tailored plan.</p>
+                <form class="gq-form" action="#" onsubmit="return false;">
+                    <div class="gq-row">
+                        <input type="text" class="gq-input" placeholder="Your Name" required>
+                        <input type="email" class="gq-input" placeholder="Email" required>
+                    </div>
+                    <div class="gq-row">
+                        <input type="text" class="gq-input" placeholder="Company / Brand" required>
+                        <select class="gq-input">
+                            <option>Service Interest</option>
+                            <option>Photography & Videography</option>
+                            <option>Social Media Marketing</option>
+                            <option>Website Design & SEO</option>
+                            <option>Ad Creation & Graphic Designing</option>
+                        </select>
+                    </div>
+                    <textarea class="gq-textarea" rows="4" placeholder="Briefly describe your goals"></textarea>
+                    <button class="gq-submit" type="submit">Get a Quote</button>
+                </form>
+                <p class="gq-foot">Prefer email? Write to us at <a href="mailto:eleviolabs@gmail.com ">eleviolabs@gmail.com</a></p>
+            </div>
+        </section>
+        
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <div class="contact-content">
+                <h2 class="contact-title">Contact Us On</h2>
+                <p class="contact-subtitle">Ready to elevate your brand? Let's talk.</p>
+                
+                <div class="contact-grid">
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <h3>Email</h3>
+                        <p><a href="mailto:eleviolabs@gmail.com">eleviolabs@gmail.com</a></p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📱</div>
+                        <h3>Phone</h3>
+                        <p><a href="tel:+918296529419">+91 8296529419</a></p>
+                        <p><a href="tel:+916363798365">+91 6363798365</a></p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <h3>Instagram</h3>
+                        <p><a href="https://www.instagram.com/eleviolabs/" target="_blank">@eleviolabs</a></p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" fill="currentColor"/>
+                    </svg>
+                        </div>
+                        <h3>Facebook</h3>
+                        <p><a href="https://www.facebook.com/profile.php?id=61581291806567" target="_blank">Elevio Agency</a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
