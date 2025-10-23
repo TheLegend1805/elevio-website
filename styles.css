@@ -209,6 +209,7 @@ body {
     display: flex;
     align-items: center;
     gap: 2rem;
+    margin-left: 25rem;
 }
 
 .logo-link {
